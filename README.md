@@ -29,7 +29,16 @@ The testbed was deployed on a private VMware NAT subnet (`192.168.218.0/24`) usi
 3. **Custom Log Onboarding Overhead:** Ingesting nested JSON application logs without custom decoders/rules in `local_rules.xml` produces no dashboard visibility when raw event archiving (`logall_json`) is disabled.
 
 ---
+## Team & Contributions
+This project was completed collaboratively:
 
+Syed Muhammad Abdullah Shah — Wazuh server/agent deployment, lab architecture setup, and functional attack/response simulations (SSH brute force, FIM, Web attacks).
+
+Abuzar — Architectural weakness testing, packet capture analysis, and empirical evidence collection.
+
+Abdullah Imran Bajwa — Systematic literature search, 10-paper comparative synthesis, and in-depth analysis of telemetry pipeline overload research.
+
+---
 ## Repository Structure
 
 ```text
