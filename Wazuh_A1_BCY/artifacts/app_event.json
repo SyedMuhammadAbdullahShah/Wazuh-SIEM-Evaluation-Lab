@@ -1,0 +1,1 @@
+{"timestamp":"2026-11-13T22:00:00Z","event_type":"login_attempt","user":{"id":"labuser","role":"admin"},"source_ip":"192.168.218.129","status":"failed","metadata":{"attempt_no":3,"geo":"PK"}}

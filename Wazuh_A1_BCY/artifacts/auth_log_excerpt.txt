@@ -1,0 +1,50 @@
+Nov 13 21:31:39 wazuh-agent sshd[32029]: Connection closed by authenticating user labuser 192.168.218.129 port 38332 [preauth]
+Nov 14 09:15:30 wazuh-agent sshd[4496]: Connection closed by authenticating user labuser 192.168.218.129 port 60900 [preauth]
+Nov 14 09:17:51 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/grep -A1 labuser /var/ossec/etc/ossec.conf
+Nov 14 09:40:38 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/grep -A1 labuser /var/ossec/etc/ossec.conf
+Nov 14 09:41:36 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/grep -A1 labuser /var/ossec/etc/ossec.conf
+Nov 14 09:41:50 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee /home/labuser/important/secret5.txt
+Nov 14 09:49:17 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/grep -A1 labuser /var/ossec/etc/ossec.conf
+Nov 14 09:51:01 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee /home/labuser/important/secret5.txt
+Nov 14 09:51:30 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee -a /home/labuser/important/secret5.txt
+Nov 14 09:51:33 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee -a /home/labuser/important/secret5.txt
+Nov 14 10:00:28 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/grep -A1 labuser /var/ossec/etc/ossec.conf
+Nov 14 10:01:01 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee /home/labuser/important/secret5.txt
+Nov 14 10:01:11 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee -a /home/labuser/important/secret5.txt~
+Nov 14 10:01:13 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee -a /home/labuser/important/secret5.txt
+Nov 14 10:01:22 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/rm /home/labuser/important/secret5.txt
+Nov 14 10:21:15 wazuh-agent sshd[4874]: Disconnected from authenticating user labuser 192.168.218.129 port 43434 [preauth]
+Nov 14 10:21:16 wazuh-agent sshd[4876]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 10:21:16 wazuh-agent sshd[4878]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 10:21:16 wazuh-agent sshd[4877]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 10:21:16 wazuh-agent sshd[4879]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 10:21:18 wazuh-agent sshd[4876]: Failed password for labuser from 192.168.218.129 port 43444 ssh2
+Nov 14 10:21:18 wazuh-agent sshd[4877]: Failed password for labuser from 192.168.218.129 port 43448 ssh2
+Nov 14 10:21:18 wazuh-agent sshd[4878]: Failed password for labuser from 192.168.218.129 port 43458 ssh2
+Nov 14 10:21:18 wazuh-agent sshd[4879]: Failed password for labuser from 192.168.218.129 port 43474 ssh2
+Nov 14 10:33:18 wazuh-agent sshd[6210]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 10:33:20 wazuh-agent sshd[6210]: Failed password for labuser from 192.168.218.129 port 49466 ssh2
+Nov 14 10:33:20 wazuh-agent sshd[6210]: Connection closed by authenticating user labuser 192.168.218.129 port 49466 [preauth]
+Nov 14 10:34:50 wazuh-agent sshd[7192]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 10:34:52 wazuh-agent sshd[7192]: Failed password for labuser from 192.168.218.129 port 45444 ssh2
+Nov 14 11:02:52 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/grep -A1 labuser /var/ossec/etc/ossec.conf
+Nov 14 11:03:35 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee /home/labuser/important/secret5.txt
+Nov 14 11:03:45 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee -a /home/labuser/important/secret5.txt
+Nov 14 11:03:53 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/rm /home/labuser/important/secret5.txt
+Nov 14 11:08:24 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/grep -A1 labuser /var/ossec/etc/ossec.conf
+Nov 14 11:08:52 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee /home/labuser/important/secret5.txt
+Nov 14 11:08:58 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/tee -a /home/labuser/important/secret5.txt
+Nov 14 11:09:07 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin ; USER=root ; COMMAND=/usr/bin/rm /home/labuser/important/secret5.txt
+Nov 14 11:20:00 wazuh-agent sshd[8211]: Disconnected from authenticating user labuser 192.168.218.129 port 60244 [preauth]
+Nov 14 11:20:01 wazuh-agent sshd[8213]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 11:20:01 wazuh-agent sshd[8216]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 11:20:01 wazuh-agent sshd[8214]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 11:20:01 wazuh-agent sshd[8215]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 11:20:03 wazuh-agent sshd[8213]: Failed password for labuser from 192.168.218.129 port 60252 ssh2
+Nov 14 11:20:03 wazuh-agent sshd[8216]: Failed password for labuser from 192.168.218.129 port 60286 ssh2
+Nov 14 11:20:03 wazuh-agent sshd[8214]: Failed password for labuser from 192.168.218.129 port 60268 ssh2
+Nov 14 11:20:03 wazuh-agent sshd[8215]: Failed password for labuser from 192.168.218.129 port 60272 ssh2
+Nov 14 11:25:59 wazuh-agent sshd[8318]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.218.129  user=labuser
+Nov 14 11:26:01 wazuh-agent sshd[8318]: Failed password for labuser from 192.168.218.129 port 44340 ssh2
+Nov 14 11:26:05 wazuh-agent sshd[8318]: Connection closed by authenticating user labuser 192.168.218.129 port 44340 [preauth]
+Nov 14 11:43:49 wazuh-agent sudo: agentadmin : TTY=pts/0 ; PWD=/home/agentadmin/artifacts ; USER=root ; COMMAND=/usr/bin/grep labuser /var/log/auth.log
