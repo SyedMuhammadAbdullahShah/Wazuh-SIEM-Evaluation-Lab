@@ -40,6 +40,11 @@ Abdullah Imran Bajwa — Systematic literature search, 10-paper comparative synt
 
 ---
 ## Repository Structure
+├── rules/
+│   └── local_rules.xml              # Custom Wazuh rules to fix nested JSON detection gap
+
+├── scripts/
+│   └── simulate_attacks.sh          # Automated Kali script for Web, Nmap, and SSH tests
 
 ```text
 ├── Technical_Report_CYA1.pdf        # Full technical report, lab methodology, evaluation & literature summary
