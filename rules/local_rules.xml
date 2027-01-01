@@ -1,0 +1,26 @@
+<group name="custom_app,json,authentication,">
+  <rule id="100100" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="event_type">^login_attempt$</field>
+    <description>Custom App: Login attempt for user $(user.id) from $(source_ip)</description>
+  </rule>
+
+  <rule id="100101" level="6">
+    <if_sid>100100</if_sid>
+    <field name="status">^failed$</field>
+    <description>Custom App: Failed login for $(user.id) from $(source_ip) (attempt $(metadata.attempt_no), geo: $(metadata.geo))</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+
+  <rule id="100102" level="10">
+    <if_sid>100101</if_sid>
+    <field name="user.role">^admin$</field>
+    <description>Custom App: Failed privileged admin login for $(user.id) from $(source_ip) (attempt $(metadata.attempt_no))</description>
+    <mitre>
+      <id>T1078</id>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+</group>
